@@ -405,7 +405,7 @@ const ARC_TEMPLATE = raw"""\begin{table}[htbp]
     \end{tabular*}
     \begin{minipage}{\textwidth}
     \vspace{0.5em}
-    \footnotesize\textit{Notes:} Points of the low-leakage arc~(\ref{eq:leakcurve}) indexed by $\theta$ in~(\ref{eq:thetadef}). The PI shock is the first shock. $\theta=0$ is symmetric leakage. The first and last rows are limiting cases, in which the CI proxy and the PI proxy, respectively, have zero leakage. $\Gamma_{11}/\Gamma_{22}=(1+\theta)/(1-\theta)$ is the relative informativeness of a common record that rationalizes the point (Theorem~\ref{thm:extraction}). When the proxies are themselves functions of the record, the restriction~(\ref{eq:recordbound}) holds at the fitted moments for $\theta$ between $<<THLO>>$ and $<<THHI>>$. Units as in Table~\ref{tab:tax_impact}. Point estimates.
+    \footnotesize\textit{Notes:} Points of the low-leakage arc~(\ref{eq:leakcurve}) indexed by $\theta$ in~(\ref{eq:thetadef}). The PI shock is the first shock. $\theta=0$ is symmetric leakage. The first and last rows are limiting cases, in which the CI proxy and the PI proxy, respectively, have zero leakage. $\Gamma_{11}/\Gamma_{22}=(1+\theta)/(1-\theta)$ is the relative informativeness of a common information set that rationalizes the point (Theorem~\ref{thm:extraction}). When the proxies are themselves functions of this information, the restriction~(\ref{eq:recordbound}) holds at the fitted moments for $\theta$ between $<<THLO>>$ and $<<THHI>>$. Units as in Table~\ref{tab:tax_impact}. Point estimates.
     \end{minipage}
 \end{table}
 """
