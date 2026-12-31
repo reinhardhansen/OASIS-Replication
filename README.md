@@ -1,19 +1,14 @@
-### Computational Requirements and Reproducibility
+# OASIS-Replication
 
-The core **OASIS** identification results are computed via a symmetric inverse square root, which is computationally instantaneous for VARs of any standard dimension. 
+Replication code and data for two papers by Neville Francis, Peter Reinhard Hansen, and Chen Tong.
 
-#### Cholesky Permutation Search (`SVARidentification.ipynb`)
-The comparative analysis involving Cholesky permutations requires more significant resources:
+| Folder | Paper |
+|---|---|
+| [`SVAR/`](SVAR) | *OASIS and Ordering Sensitivity in Structural VARs* |
+| [`Proxy/`](Proxy) | *Proxy VARs with Cross-Shock Leakage* |
 
-* **Permutation Search:** For the 14-variable SVAR from Fry-McKibbin et al. (2025), there are $14!$ (over 87 billion) possible variable orderings. Evaluating the average correlation $\bar{\rho}_c$ for every permutation takes several days on a standard desktop workstation.
-* **Default Behavior:** To ensure exact reproducibility without an excessive computational burden, the replication script (`SVARidentification.ipynb`) defaults to:
-    1.  Using a fixed pseudo-random seed (`MersenneTwister(2026)`) to evaluate a representative subset of $10^6$ permutations.
-    2.  Loading the pre-computed globally optimal permutations from the serialized Julia data file `OASIS_FGKV25best.jld2` to reproduce Table 2 (Table \ref{tab:EmpiricalResults} in the text) instantaneously.
-* **Executing the Full Search:** For researchers wishing to execute the complete search over all 87 billion permutations, the logic is retained in the script. Note that this requires a high-performance environment or several days of uptime.
+Each folder is self-contained and has its own README with the software requirements, the instructions, and the source of the data.
 
-#### Proxy-VAR SVAR-IV Replication (`ProxyVARreplication.ipynb`)
-The newly added proxy-VAR replications are computationally lightweight and can be executed seamlessly on a standard machine:
+The two papers supersede an earlier combined manuscript, "Principled Identification of Structural Dynamic Models" ([arXiv:2512.17005](https://arxiv.org/abs/2512.17005), [NBER Working Paper 34623](https://www.nber.org/papers/w34623)). The code for that manuscript is in the [history](https://github.com/reinhardhansen/OASIS-Replication/tree/121fda4) of this repository.
 
-* **Mertens and Ravn (2013):** The structural impact matrix reconstruction and economic multiplier calculations rely on direct algebraic operations and execute instantaneously.
-* **Stock and Watson (2012):** This estimation calculates standard errors using a MATLAB-style wild bootstrap procedure. By default, the script executes $1000$ bootstrap iterations (`n_boot = 1000`), which completes in a matter of seconds. 
-* **Data Requirements:** Reproducing the Stock and Watson (2012) results requires the accompanying dataset, which the script loads directly from the local path `SW2012DATA/SW2012DATA.xlsx`.
+The data from other studies remain subject to the terms of their original sources. Please cite the original studies if you use them.

@@ -1,0 +1,8 @@
+.DS_Store
+Icon?
+.ipynb_checkpoints/
+__pycache__/
+# written by the code, not needed in the repository
+Proxy/output/tax_ar_grid.csv
+SVAR/Julia/*.pdf
+SVAR/Python/eqstats.json

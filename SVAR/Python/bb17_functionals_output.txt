@@ -1,0 +1,27 @@
+T=112, block rule, sample 1987:Q1-2014:Q4 after lags. Output response (percent) to a one-s.d. uncertainty shock.
+published ordering (VXO first): h=0..8 [-0.107 -0.183 -0.201 -0.23  -0.159 -0.146 -0.127 -0.103 -0.067]
+OASIS shock:                    h=0..8 [-0.037 -0.107 -0.121 -0.169 -0.105 -0.101 -0.085 -0.069 -0.035]
+h=3: published -0.230, OASIS -0.169, range over 128 predecessor sets [-0.284, -0.079]
+  most negative at S={P,M2}, least negative at S={Y,C,I,Hrs,R}
+  number of S with response < 0 at h=3: 128 of 128
+  share of S with negative response, by horizon h=0..12: [0.48 1.   1.   1.   1.   1.   0.95 0.86 0.65 0.47 0.34 0.25 0.22]
+  S={Y}: h=3 -0.130
+  S={C}: h=3 -0.136
+  S={I}: h=3 -0.145
+  S={Hrs}: h=3 -0.224
+  S={P}: h=3 -0.242
+  S={M2}: h=3 -0.270
+  S={R}: h=3 -0.223
+  S=all others (VXO last): h=3 -0.108
+  VXO position (|S|+1): largest decline 3, smallest decline 6
+  delta_VXO = 0.336, attained at S={P,M2}; S=empty gives 0.323
+  impact on log VXO (x100): published 15.62, S={Y} 15.13 (reduction 3.1%); OASIS 14.81
+  h=3 output response scaled to the published impact on VXO: S={Y} -0.134, OASIS -0.178
+
+MBB: 5000 draws, block 16, seed 19421021
+  published: -0.2303 (se 0.0759)   OASIS: -0.1685 (se 0.0649)
+  min over S: -0.2838 (se 0.0795)   max over S: -0.0792 (se 0.0677)
+  pointwise one-sided 90% upper limit, published ordering: -0.179
+  simultaneous 90% one-sided upper limits over 128 S: c=1.76, largest upper limit +0.040 (S={Y,C,I,Hrs,R}), number of S with upper limit < 0: 91
+  sets with simultaneous upper limit >= 0: ['{Y,C}', '{C,I}', '{C,R}', '{Y,C,I}', '{Y,C,Hrs}', '{Y,C,P}', '{Y,C,R}', '{C,I,Hrs}', '{C,I,P}', '{C,I,M2}', '{C,I,R}', '{Y,C,I,Hrs}', '{Y,C,I,P}', '{Y,C,I,M2}', '{Y,C,I,R}', '{Y,C,Hrs,P}', '{Y,C,Hrs,R}', '{Y,C,P,R}', '{C,I,Hrs,P}', '{C,I,Hrs,M2}', '{C,I,Hrs,R}', '{C,I,P,R}', '{C,I,M2,R}', '{Y,C,I,Hrs,P}', '{Y,C,I,Hrs,M2}', '{Y,C,I,Hrs,R}', '{Y,C,I,P,R}', '{Y,C,I,M2,R}', '{Y,C,Hrs,P,R}', '{C,I,Hrs,P,M2}', '{C,I,Hrs,P,R}', '{C,I,Hrs,M2,R}', '{C,I,P,M2,R}', '{Y,C,I,Hrs,P,R}', '{Y,C,I,Hrs,M2,R}', '{C,I,Hrs,P,M2,R}', '{Y,C,I,Hrs,P,M2,R}']
+  pointwise one-sided 90% upper limits >= 0: 0 of 128

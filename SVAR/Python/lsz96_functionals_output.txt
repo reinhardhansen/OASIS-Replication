@@ -1,0 +1,21 @@
+T=235. Cumulative responses through H=20 to the monetary shock, by predecessor set of FFR:
+  S={}                 GDP -0.433   DEF +0.461
+  S={GDP}              GDP -0.601   DEF +0.393
+  S={DEF}              GDP -0.351   DEF +0.007
+  S={M2}               GDP -0.257   DEF +0.534
+  S={GDP,DEF}          GDP -0.523   DEF -0.069
+  S={GDP,M2}           GDP -0.429   DEF +0.464
+  S={DEF,M2}           GDP -0.183   DEF +0.102
+  S={GDP,DEF,M2}       GDP -0.358   DEF +0.024
+GDP range [-0.601,-0.183]   DEF range [-0.069,+0.534]
+
+MBB: 5000 draws, block 20, seed 19421021
+  S={}                 GDP -0.433 (se 0.346)   DEF +0.461 (se 0.438)
+  S={GDP}              GDP -0.601 (se 0.291)   DEF +0.393 (se 0.439)
+  S={DEF}              GDP -0.351 (se 0.348)   DEF +0.007 (se 0.418)
+  S={M2}               GDP -0.257 (se 0.354)   DEF +0.534 (se 0.431)
+  S={GDP,DEF}          GDP -0.523 (se 0.301)   DEF -0.069 (se 0.403)
+  S={GDP,M2}           GDP -0.429 (se 0.300)   DEF +0.464 (se 0.433)
+  S={DEF,M2}           GDP -0.183 (se 0.360)   DEF +0.102 (se 0.415)
+  S={GDP,DEF,M2}       GDP -0.358 (se 0.313)   DEF +0.024 (se 0.400)
+simultaneous 90% one-sided upper limits for GDP: c=1.66, largest upper limit +0.414, all: [ 0.139 -0.119  0.225  0.33  -0.024  0.068  0.414  0.161]
